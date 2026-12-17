@@ -1,0 +1,69 @@
+# #Strings:It is a seq of characters :alphabets,numbers,special characters and emojis
+# #Strings are a sequence of characters enclosed in either single quotes (' ') or double quotes (" "). In Python, you can also use triple quotes (''' ''' or """ """) for multi-line strings. Here are some examples:
+# # 1.single quotes: 'Hello, World!'
+# # 2.double quotes: "Python is fun."
+# # 3.triple quotes: '''This is a multi-line string.'''
+# # 4.triple quotes: """This is also a multi-line string."""
+
+# # string also supports indexing and slicing, which allows you to access individual characters or substrings within the string. For example:
+# # str1 = "Hello, World!"
+# # print(str1[0])  # Output: H
+# # print(str1[7:12])  # Output: World
+# # print(str1[-2])
+# # Name="Sameer"
+# # print(Name[3])
+# # print(Name[0:3])
+# # print(Name[-4:-1])
+# # str45="123456789"
+# # print(str45[0:5]) # Output: 12345
+# # print(str45[0:3:1]) # Output: 123
+# # print(str45[3::1]) # Output: 456789
+
+# # #String Manipulation: Strings in Python come with a variety of built-in methods that allow you to manipulate and transform them. Here are some commonly used string manipulation methods:
+# # # 1. upper(): Converts all characters in the string to uppercase.
+# # str5="python"
+# # s = "python"
+# # s.upper()
+# # print(s)
+# # str2="Boby@123"
+# # print(str2.upper())
+# # print(str2.lower())  # Output: boby@123
+# # print(str5.upper())  # Output: PYTHON
+# # # 2. lower(): Converts all characters in the string to lowercase.
+# # print(str5.lower())  # Output: python
+# # str4="APPLE"
+# # print(str4.lower())
+#  # Output: apple
+# #  3. strip(): Removes leading and trailing whitespace from the string.
+# # str6="  Python  "
+# # print(str6.strip())  # Output: Python
+# # # 4. capitalize(): Capitalizes the first character of the string.
+# # print(str5.capitalize())  # Output: Python
+# str3="123Danny is a good boy"
+# print(str3.capitalize())  # Output: 123danny is a good boy
+# # # 5. title(): Capitalizes the first character of each word in the string.
+# # print(str5.title())  # Output: Python
+# str8="ABCdef"
+# print(str8.title())  # Output: Abcdef
+# # # 6. split(): Splits the string into a list of substrings based on a specified delimiter.
+# # str7="Hello,World,Python"
+# # print(str7.split(","))  # Output: ['Hello', 'World', 'Python']
+# # # 7. swapcase(): Swaps the case of each character in the string (uppercase becomes lowercase and vice versa).
+# # print(str5.swapcase())  # Output: PYTHON
+# str9="PyThOn"
+# print(str9.swapcase())  # Output: pYtHoN
+#---------------------------------
+# Search and find methods: These methods allow you to search for substrings within a string and find their positions. Some commonly used search and find methods include:
+# 1. find(): Returns the index of the first occurrence of a substring within the string. If the substring is not found, it returns -1.
+# str10 = "Hello, World!"
+# print(str10.find("World"))  # Output: 7
+# print(str10.find("Python"))  # Output: -1
+# # 2. index(): Similar to find(), but raises a ValueError if the substring is not found.
+# print(str10.index("Hello"))  # Output: 0
+# # print(str10.index("Python"))  # Raises ValueError: substring not found
+# # 3. count(): Returns the number of occurrences of a substring within the string.
+# str11 = "Python is fun. Python is easy."
+# print(str11.count("Python"))  # Output: 2
+
+str12 = "Hello, World! Hello, Python!"
+print(str12.count("Hello"))  # Output: 2
